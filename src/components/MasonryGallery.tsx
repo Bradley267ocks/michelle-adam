@@ -7,12 +7,12 @@ import { motion } from 'motion/react';
 
 export default function MasonryGallery() {
   const socialImages = [
-    { url: '/src/assets/images/womenswear_hero_1781112024871.png', span: 'col-span-1 row-span-1' },
-    { url: '/src/assets/images/menswear_hero_1781112038164.png', span: 'col-span-1 row-span-2' },
-    { url: '/src/assets/images/luxury_editorial_1781112051250.png', span: 'col-span-2 row-span-1' },
-    { url: '/src/assets/images/lifestyle_abstract_1_1781112062465.png', span: 'col-span-1 row-span-1' },
-    { url: '/src/assets/images/luxury_watch_detail_1781112076374.png', span: 'col-span-1 row-span-2' },
-    { url: '/src/assets/images/luxury_perfume_detail_1781112091602.png', span: 'col-span-1 row-span-1' },
+    { url: 'https://i.ibb.co/1WxRtMP/1781117612153-Michelle.png', span: 'col-span-1 row-span-1' },
+    { url: 'https://i.ibb.co/n8bmbJTr/Screenshot-20260610-205422-Gallery-adam.png', span: 'col-span-1 row-span-2' },
+    { url: 'https://i.ibb.co/v6SgVp3p/1781118448011.png', span: 'col-span-2 row-span-1' },
+    { url: 'https://i.ibb.co/LhBX8yVg/1781118438993-hand-bag-and-jewelery.png', span: 'col-span-1 row-span-1' },
+    { url: 'https://i.ibb.co/3y86kmsM/1781118434510-whatches.png', span: 'col-span-1 row-span-2' },
+    { url: 'https://i.ibb.co/hxCqSmzM/Gemini-Generated-Image-op6icyop6icyop6i-3-Fragrance.png', span: 'col-span-1 row-span-1' },
   ];
 
   return (

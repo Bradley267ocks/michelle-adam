@@ -7,11 +7,11 @@ import { motion } from 'motion/react';
 
 export default function MoreThanFashion() {
   const categories = [
-    { title: 'Style Journal', image: '/src/assets/images/lifestyle_abstract_1_1781112062465.png', span: 'col-span-2 row-span-1' },
-    { title: 'Grooming', image: '/src/assets/images/menswear_hero_1781112038164.png', span: 'col-span-1 row-span-1' },
-    { title: 'Beauty', image: '/src/assets/images/womenswear_hero_1781112024871.png', span: 'col-span-1 row-span-2' },
-    { title: 'Fragrance', image: '/src/assets/images/luxury_perfume_detail_1781112091602.png', span: 'col-span-2 row-span-1' },
-    { title: 'Luxury Lifestyle', image: '/src/assets/images/luxury_editorial_1781112051250.png', span: 'col-span-1 row-span-1' },
+    { title: 'Style Journal', image: 'https://i.ibb.co/8nGwM80R/Gemini-Generated-Image-op6icyop6icyop6i-4-books-and-sun-glasses.png', span: 'col-span-2 row-span-1' },
+    { title: 'Grooming', image: 'https://i.ibb.co/n8bmbJTr/Screenshot-20260610-205422-Gallery-adam.png', span: 'col-span-1 row-span-1' },
+    { title: 'Beauty', image: 'https://i.ibb.co/yFvJGF0c/1781118443057-oil.png', span: 'col-span-1 row-span-2' },
+    { title: 'Fragrance', image: 'https://i.ibb.co/hxCqSmzM/Gemini-Generated-Image-op6icyop6icyop6i-3-Fragrance.png', span: 'col-span-2 row-span-1' },
+    { title: 'Luxury Lifestyle', image: 'https://i.ibb.co/3y86kmsM/1781118434510-whatches.png', span: 'col-span-1 row-span-1' },
   ];
 
   return (

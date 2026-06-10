@@ -12,7 +12,7 @@ export default function FeaturedDivisions() {
       title: 'MICHELLE CRAWFORD',
       subtitle: 'Luxury Womenswear',
       cta: 'Explore Women',
-      image: '/src/assets/images/womenswear_hero_1781112024871.png',
+      image: 'https://i.ibb.co/1WxRtMP/1781117612153-Michelle.png',
       bgColor: 'bg-sand-beige/10',
       textColor: 'text-matte-black'
     },
@@ -21,7 +21,7 @@ export default function FeaturedDivisions() {
       title: 'ADAM NOIR',
       subtitle: 'Modern Menswear',
       cta: 'Explore Men',
-      image: '/src/assets/images/menswear_hero_1781112038164.png',
+      image: 'https://i.ibb.co/n8bmbJTr/Screenshot-20260610-205422-Gallery-adam.png',
       bgColor: 'bg-charcoal',
       textColor: 'text-white'
     }

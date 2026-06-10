@@ -12,28 +12,28 @@ export default function NewArrivals() {
       id: '1',
       title: 'Silk Evening Gown',
       price: '$2,450',
-      image: '/src/assets/images/womenswear_hero_1781112024871.png',
+      image: 'https://i.ibb.co/1WxRtMP/1781117612153-Michelle.png',
       category: 'Dresses'
     },
     {
       id: '2',
-      title: 'Charcoal Wool Coat',
+      title: 'Signature Wool Blazer',
       price: '$1,890',
-      image: '/src/assets/images/menswear_hero_1781112038164.png',
+      image: 'https://i.ibb.co/MDnSkR5k/Gemini-Generated-Image-op6icyop6icyop6i-1-Jackets.png',
       category: 'Jackets'
     },
     {
       id: '3',
-      title: 'Signature Gold Chronograph',
-      price: '$4,200',
-      image: '/src/assets/images/luxury_watch_detail_1781112076374.png',
-      category: 'Watches'
+      title: 'Pointed Cap-Toe Oxford',
+      price: '$1,100',
+      image: 'https://i.ibb.co/ksGFn7bb/Gemini-Generated-Image-op6icyop6icyop6i-2-shoes.png',
+      category: 'Shoes'
     },
     {
       id: '4',
       title: 'L’Essence Fragrance',
       price: '$280',
-      image: '/src/assets/images/luxury_perfume_detail_1781112091602.png',
+      image: 'https://i.ibb.co/hxCqSmzM/Gemini-Generated-Image-op6icyop6icyop6i-3-Fragrance.png',
       category: 'Fragrance'
     }
   ];

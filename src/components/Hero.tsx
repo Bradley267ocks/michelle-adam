@@ -14,7 +14,7 @@ export default function Hero() {
           initial={{ scale: 1.1 }}
           animate={{ scale: 1 }}
           transition={{ duration: 1.5, ease: "easeOut" }}
-          src="/src/assets/images/womenswear_hero_1781112024871.png"
+          src="https://i.ibb.co/1WxRtMP/1781117612153-Michelle.png"
           alt="Michelle Crawford - Womenswear"
           className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
         />
@@ -41,7 +41,7 @@ export default function Hero() {
           initial={{ scale: 1.1 }}
           animate={{ scale: 1 }}
           transition={{ duration: 1.5, ease: "easeOut" }}
-          src="/src/assets/images/menswear_hero_1781112038164.png"
+          src="https://i.ibb.co/n8bmbJTr/Screenshot-20260610-205422-Gallery-adam.png"
           alt="Adam Noir - Menswear"
           className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
         />

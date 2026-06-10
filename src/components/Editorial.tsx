@@ -22,7 +22,7 @@ export default function Editorial() {
         className="absolute inset-0 w-full h-[120%]"
       >
         <img 
-          src="/src/assets/images/luxury_editorial_1781112051250.png" 
+          src="https://i.ibb.co/N6pspQnR/1781118454258.png" 
           alt="Luxury Editorial"
           className="w-full h-full object-cover opacity-70"
         />
